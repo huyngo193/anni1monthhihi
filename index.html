@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kỷ Niệm 1 Tháng - For You</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- heart particles and confetti canvases -->
+  <canvas id="heart-canvas"></canvas>
+  <canvas id="confetti" class="confetti-canvas"></canvas>
+
+  <div class="preloader" id="preloader">
+    <div class="road">
+      <div class="car" id="car">
+        <img src="asset/xe.png" alt="car" id="carImg">
+        <div>
+          <svg width="60" height="18" viewBox="0 0 60 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="60" height="18" rx="9" fill="#ffd6e8"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <header>
+      <h1>1 Tháng Của Chúng Ta ❤️</h1>
+      <div class="controls">
+        <button class="btn" id="playMusic">Phát Nhạc</button>
+        <button class="btn" id="toggleHearts">Hiệu Ứng Trái Tim</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <section class="left">
+        <div class="hero">
+          <div class="photo"><img id="mainPhoto" src="asset/img1.jpg" alt="Ảnh của em"></div>
+          <div class="intro">
+            <h2 id="headline">Chúc mừng 1 tháng yêu nhau!</h2>
+            <p id="sub">Cảm ơn em đã đến bên anh — mỗi ngày đều là một điều kì diệu.</p>
+            <div class="actions">
+              <button class="btn" id="surpriseBtn">Nhấn để nhận bất ngờ</button>
+              <button class="btn" id="openGift">Mở quà</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-section" style="margin-top:12px">
+          <h3 style="margin:0 0 10px 0;color:var(--deep)">Trò chơi nhỏ (Quiz)</h3>
+          <div class="quiz" id="quiz"></div>
+          <div style="text-align:center;margin-top:8px"><button class="btn" id="submitQuiz">Nộp bài</button></div>
+        </div>
+        <!-- Video kỷ niệm -->
+<section class="video-section">
+  <h2>🎬 Video Kỷ Niệm</h2>
+  <video id="memoryVideo" controls>
+    <source src="asset/video.mp4" type="video/mp4">
+    Trình duyệt của bạn không hỗ trợ video.
+  </video>
+</section>
+
+        <div class="card-section" style="margin-top:12px">
+          <h3 style="margin:0 0 10px 0;color:var(--deep)">Bộ sưu tập ảnh</h3>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <img src="asset/img2.jpg" style="width:80px;height:80px;border-radius:10px;object-fit:cover"/>
+            <img src="asset/img3.jpg" style="width:80px;height:80px;border-radius:10px;object-fit:cover"/>
+            <img src="asset/img4.jpg" style="width:80px;height:80px;border-radius:10px;object-fit:cover"/>
+            <img src="asset/img5.jpg" style="width:80px;height:80px;border-radius:10px;object-fit:cover"/>
+             <img src="asset/img6.jpg" style="width:80px;height:80px;border-radius:10px;object-fit:cover"/>
+              <img src="asset/img7.jpg" style="width:80px;height:80px;border-radius:10px;object-fit:cover"/>
+          </div>
+        </div>
+      </section>
+
+      <aside class="right">
+        <div class="card-section">
+          <h4 style="margin:0 0 8px 0;color:var(--deep)">Hộp quà</h4>
+          <div class="gift" id="gift">
+            <div class="lid"></div>
+            <div class="box"></div>
+          </div>
+          <p style="text-align:center;margin:6px 0 0 0;color:#692a4a">Bấm "Mở quà" hoặc nhấp vào hộp để nhận phần quà ảo.</p>
+        </div>
+
+        <div class="card-section" style="margin-top:12px">
+          <h4 style="margin:0 0 8px 0;color:var(--deep)">Lời nhắn đặc biệt</h4>
+          <div style="padding:10px;border-radius:10px;background:white">
+            <div id="message">Vô tình 2 đứa điên gặp nhau hihi 💖
+                Nhưng mà chắc là chưa hiểu nhau lắm. Có nhiều lúc hơi buồn hehe.
+                Chắc vì anh không kiểu thoải mái như em ớ. Mỗi ngừi mỗi tính mò
+                Xác định quen thì anh sẽ nghiêm túc. Mong em cũng vậy nhó 💖💖💖
+            </div>
+            <div class="name3d" id="name3d" style="display:none"><span id="nameSpan"></span></div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <small>Thiết kế bởi Tộc — sửa chữ, ảnh, âm nhạc Tộc,Núi,Bịnh,Mày,Nó,Thk L,L Đao....</small>
+    </footer>
+  </div>
+
+  <audio id="music" src="music.mp3" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
